@@ -1,0 +1,52 @@
+@FirstAPI_HostAddress = http://localhost:5020
+
+
+
+GET {{FirstAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+
+
+GET {{FirstAPI_HostAddress}}/api/books
+
+###
+
+@id=0
+GET {{FirstAPI_HostAddress}}/api/books/2
+
+###
+
+POST {{FirstAPI_HostAddress}}/api/books
+Content-Type: application/json
+
+{
+  "title": "C# unlocked",
+  "author" : "Aylin",
+  "yearPublished" : 2004
+}
+
+###
+
+PUT {{FirstAPI_HostAddress}}/api/books/5
+Content-Type: application/json
+
+{
+    "id" : 5,
+    "title": "CSS BOOK",
+    "author": "F. Scott Fitzgerald",
+    "yearPublished": 1925
+}
+
+###
+
+GET {{FirstAPI_HostAddress}}/api/books
+
+###
+
+GET {{FirstAPI_HostAddress}}/api/books/{{id}}
+
+###
+
+DELETE {{FirstAPI_HostAddress}}/api/books/4
+
+###
